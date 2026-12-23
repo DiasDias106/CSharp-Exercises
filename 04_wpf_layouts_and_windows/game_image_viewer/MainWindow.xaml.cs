@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace imagens_do_jogo
+namespace game_images
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

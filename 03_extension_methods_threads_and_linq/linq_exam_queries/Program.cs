@@ -5,67 +5,67 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Exercicios_linq
+namespace Linq_exercises
 {
     internal class Program
     {
-        static List<Aluno> alunos = new List<Aluno>()
+        static List<Student> students = new List<Student>()
         {
-            new Aluno { Num = 1, Nome = "Tio Patinhas", Turma = "A" },
-            new Aluno { Num = 2, Nome = "Pato Donald", Turma = "B" },
-            new Aluno { Num = 3, Nome = "Vovó Donald", Turma = "A" },
-            new Aluno { Num = 4, Nome = "Peninha", Turma = "B" },
-            new Aluno { Num = 5, Nome = "Zé Carioca", Turma = "A" }
+            new Student { Num = 1, Name = "Scrooge McDuck", Class = "A" },
+            new Student { Num = 2, Name = "Donald Duck", Class = "B" },
+            new Student { Num = 3, Name = "Grandma Duck", Class = "A" },
+            new Student { Num = 4, Name = "Fethry Duck", Class = "B" },
+            new Student { Num = 5, Name = "José Carioca", Class = "A" }
         };
 
-        private static List<Exame> exames = new List<Exame>()
+        private static List<Exam> exams = new List<Exam>()
         {
-            new Exame { Num = 1, Disciplina = "ProgII", Nota = 12 },
-            new Exame { Num = 1, Disciplina = "BD", Nota = 9 },
-            new Exame { Num = 1, Disciplina = "Redes", Nota = 11 },
-            new Exame { Num = 2, Disciplina = "ProgII", Nota = 12 },
-            new Exame { Num = 2, Disciplina = "BD", Nota = 16 },
-            new Exame { Num = 2, Disciplina = "Redes", Nota = 17 },
+            new Exam { Num = 1, Subject = "ProgII", Grade = 12 },
+            new Exam { Num = 1, Subject = "DB", Grade = 9 },
+            new Exam { Num = 1, Subject = "Networks", Grade = 11 },
+            new Exam { Num = 2, Subject = "ProgII", Grade = 12 },
+            new Exam { Num = 2, Subject = "DB", Grade = 16 },
+            new Exam { Num = 2, Subject = "Networks", Grade = 17 },
 
-            new Exame { Num = 3, Disciplina = "BD", Nota = 10 },
-            new Exame { Num = 3, Disciplina = "Redes", Nota = 11 },
-            new Exame { Num = 4, Disciplina = "ProgII", Nota = 9 },
-            new Exame { Num = 4, Disciplina = "Redes", Nota = 15 },
+            new Exam { Num = 3, Subject = "DB", Grade = 10 },
+            new Exam { Num = 3, Subject = "Networks", Grade = 11 },
+            new Exam { Num = 4, Subject = "ProgII", Grade = 9 },
+            new Exam { Num = 4, Subject = "Networks", Grade = 15 },
         };
 
         static void Main(string[] args)
         {
-            //Alunos da turma A
-            //var disciplinas = exames.Select(e => e.Disciplina).Distinct()
+            //Students in class A
+            //var subjects = exams.Select(e => e.Subject).Distinct()
             //    .Where(z=>z.Contains("r"))
             //    .OrderBy(d => d);
-            //foreach(var d in disciplinas) Console.WriteLine($"{d}");
-            var delta = alunos.Join(
-                exames,
+            //foreach(var d in subjects) Console.WriteLine($"{d}");
+            var delta = students.Join(
+                exams,
                 a => a.Num,
                 e => e.Num,
                 (al, ex) => new
                 {
                     Num = al.Num,
-                    Nome = al.Nome,
-                    Turma = al.Turma,
-                    Disciplina = ex.Disciplina,
-                    Nota = ex.Nota
+                    Name = al.Name,
+                    Class = al.Class,
+                    Subject = ex.Subject,
+                    Grade = ex.Grade
 
                 }
             ).GroupBy(
-                x => x.Turma,
+                x => x.Class,
                 x => x,
                 (k, g) => new {
-                    Turma = k,
-                    Media = g.Average(x => x.Nota),
-                    TotalExames = g.Count(),
-                    Positivas = g.Count(x => x.Nota >= 10)
+                    Class = k,
+                    Average = g.Average(x => x.Grade),
+                    TotalExams = g.Count(),
+                    Passed = g.Count(x => x.Grade >= 10)
                 }
-            ).OrderByDescending(e => e.Media);
+            ).OrderByDescending(e => e.Average);
 
-            foreach (var i in delta) Console.WriteLine($"{i.Turma} " +
-                                                       $"Média:{i.Media:0.00} TotalExames:{i.TotalExames} Posis:{i.Positivas}");
+            foreach (var i in delta) Console.WriteLine($"{i.Class} " +
+                                                       $"Average:{i.Average:0.00} TotalExams:{i.TotalExams} Passed:{i.Passed}");
         }
     }
 }

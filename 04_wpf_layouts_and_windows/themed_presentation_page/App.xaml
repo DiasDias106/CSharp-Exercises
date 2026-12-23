@@ -1,7 +1,7 @@
-﻿<Application x:Class="pagina_tematica.App"
+﻿<Application x:Class="themed_page.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:pagina_tematica"
+             xmlns:local="clr-namespace:themed_page"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
          

@@ -4,14 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Materia_geral
+namespace General_practice
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Dados dado = new Dados();
-            dado.ver();
+            Data item = new Data();
+            item.show();
             Console.ReadLine();
         }
     }

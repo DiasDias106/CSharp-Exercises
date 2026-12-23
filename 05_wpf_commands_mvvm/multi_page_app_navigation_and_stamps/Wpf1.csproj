@@ -57,14 +57,14 @@
     </ApplicationDefinition>
     <Compile Include="Controller\Cmd.cs" />
     <Compile Include="Controller\ControllerI.cs" />
-    <Compile Include="View\Dados.xaml.cs">
-      <DependentUpon>Dados.xaml</DependentUpon>
+    <Compile Include="View\Dice.xaml.cs">
+      <DependentUpon>Dice.xaml</DependentUpon>
     </Compile>
-    <Compile Include="View\Inicio.xaml.cs">
-      <DependentUpon>Inicio.xaml</DependentUpon>
+    <Compile Include="View\Home.xaml.cs">
+      <DependentUpon>Home.xaml</DependentUpon>
     </Compile>
-    <Compile Include="View\Selos.xaml.cs">
-      <DependentUpon>Selos.xaml</DependentUpon>
+    <Compile Include="View\Stamps.xaml.cs">
+      <DependentUpon>Stamps.xaml</DependentUpon>
     </Compile>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -78,15 +78,15 @@
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
-    <Page Include="View\Dados.xaml">
+    <Page Include="View\Dice.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="View\Inicio.xaml">
+    <Page Include="View\Home.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="View\Selos.xaml">
+    <Page Include="View\Stamps.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -121,7 +121,7 @@
     <Folder Include="Model\" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="Imagens\6.jpg" />
+    <Resource Include="Images\6.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace programa_multifunções.Properties
+namespace multifunction_app.Properties
 {
 
 

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace teste_special.Properties
+namespace special_test.Properties
 {
 
 

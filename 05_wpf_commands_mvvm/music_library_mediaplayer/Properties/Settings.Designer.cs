@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace biblioteca_musicas.Properties
+namespace music_library.Properties
 {
 
 

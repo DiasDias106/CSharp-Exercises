@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace progeto_wpf_themepage
+namespace wpf_themepage_project
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

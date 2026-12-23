@@ -5,50 +5,50 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace adivinhar_numero.imagens
+namespace guess_the_number.images
 {
     internal class Controller :UIElement
     {
-        public Cmd cmdadivinha { get; set; }
-        public Cmd cmdlimpar { get; set; }
+        public Cmd cmdGuess { get; set; }
+        public Cmd cmdClear { get; set; }
 
 
         public Controller()
         {
-            cmdadivinha = new Cmd(Adivinha, Canadivinha);
-            cmdlimpar = new Cmd(Limpa, Canlimpa);
+            cmdGuess = new Cmd(Guess, CanGuess);
+            cmdClear = new Cmd(Clear, CanClear);
         }
         MainWindow main = (MainWindow)App.Current.MainWindow;
 
-        public bool Canadivinha(object parameter)
+        public bool CanGuess(object parameter)
         {
             return true;
         }
-        public void Adivinha(object parameter)
+        public void Guess(object parameter)
         {
             Random random = new Random( );
-            string parametro = parameter.ToString();
-            int numa = random.Next(0, 1001);
-            int numero = Convert.ToInt32(parametro);
+            string param = parameter.ToString();
+            int secret = random.Next(0, 1001);
+            int number = Convert.ToInt32(param);
             int temp = 10;
             while (temp != 0) {
-                if (numero != numa)
+                if (number != secret)
                 {
-                    main.txtresult.Text = "Errado";
+                    main.txtresult.Text = "Wrong";
                     temp = temp - 1;
                 } else
                 {
-                    main.txtresult.Text = "acertou" + "," + "parabens\t" + numa;
+                    main.txtresult.Text = "correct" + "," + "congratulations\t" + secret;
                 }
             }
         }
-        public bool Canlimpa(object parameter)
+        public bool CanClear(object parameter)
         {
             return true;
         }
-        public void Limpa(object parameter)
+        public void Clear(object parameter)
         {
-            main.txtmostra.Clear();
+            main.txtDisplay.Clear();
             main.txtresult.Clear();
         }
 

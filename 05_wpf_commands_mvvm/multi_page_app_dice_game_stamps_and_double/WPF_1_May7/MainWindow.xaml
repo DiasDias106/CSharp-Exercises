@@ -1,0 +1,67 @@
+﻿<Window x:Class="WPF_1_May7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_1_May7"
+        xmlns:controller="clr-namespace:WPF_1_May7.Controlers"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="800" Width="700">
+
+    <Window.Resources>
+        <controller:Controller x:Key="ctrl"></controller:Controller>
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="341*"/>
+            <RowDefinition Height="50*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0">
+            <Menu FontSize="23">
+                <MenuItem Header="File">
+                    <MenuItem
+                        CommandParameter="Home"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Header="Home">
+                        
+                    </MenuItem>
+                    <Separator/>
+                    <MenuItem
+                        CommandParameter="DiceGame"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Header="Dice game">
+                    </MenuItem>
+                    
+                    <MenuItem
+                        CommandParameter="Stamps"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Header="Stamp machine">
+                        
+                    </MenuItem>
+
+                    <MenuItem
+                        CommandParameter="DoubleNumber"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Header="Double">
+
+                    </MenuItem>
+                </MenuItem>
+
+                <MenuItem
+                    Command="{Binding cmdExit, Source={StaticResource ctrl}}"
+                    Header="Exit"></MenuItem>
+            </Menu>
+
+        </DockPanel>
+
+        <Frame
+            Source="/Views/DiceGame.xaml" 
+            Grid.Row="1" x:Name="frame">
+            <!--Switch back to home /Views/Home.xaml-->
+        </Frame>
+        <StackPanel Grid.Row="2" Background="Black"></StackPanel>
+
+    </Grid>
+</Window>

@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace musica.Controller
+namespace music.Controller
 {
     internal class Cmd : ICommand
     {

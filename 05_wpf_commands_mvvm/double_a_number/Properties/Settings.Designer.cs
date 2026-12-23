@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Dobro.Properties
+namespace DoubleNumber.Properties
 {
 
 

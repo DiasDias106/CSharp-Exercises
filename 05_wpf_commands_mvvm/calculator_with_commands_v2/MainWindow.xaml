@@ -1,12 +1,12 @@
-﻿<Window x:Class="Calculadora.MainWindow"
+﻿<Window x:Class="Calculator.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Calculadora"
+        xmlns:local="clr-namespace:Calculator"
         mc:Ignorable="d"
         Background="Black"
-        Title="Calculadora" Height="800" Width="700">
+        Title="Calculator" Height="800" Width="700">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="1*"/>
@@ -24,13 +24,13 @@
         </Grid.RowDefinitions>
         <DockPanel Grid.ColumnSpan="4" Background="Blue">
             <Menu>
-                <MenuItem Header="Opções">
-                    <MenuItem Header="iniciar" FontWeight="bold"/>
-                    <MenuItem Header="sair" FontWeight="Bold"/>
+                <MenuItem Header="Options">
+                    <MenuItem Header="start" FontWeight="bold"/>
+                    <MenuItem Header="exit" FontWeight="Bold"/>
                 </MenuItem>
             </Menu>
         </DockPanel>
-        <TextBox x:Name="txconta" Grid.ColumnSpan="4" Height="60" Width="400" Margin="150,60,150,120" Grid.Row="1"/>
+        <TextBox x:Name="txtInput" Grid.ColumnSpan="4" Height="60" Width="400" Margin="150,60,150,120" Grid.Row="1"/>
         <Button Grid.Column="0" Grid.Row="2" Background="White" Margin="15">
             <TextBlock FontSize="50"> 1 </TextBlock>
         </Button>

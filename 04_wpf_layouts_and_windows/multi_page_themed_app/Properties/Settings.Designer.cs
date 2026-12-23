@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace progeto_wpf_themepage.Properties
+namespace wpf_themepage_project.Properties
 {
 
 

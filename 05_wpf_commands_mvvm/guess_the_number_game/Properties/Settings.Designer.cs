@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace adivinhar_numero.Properties
+namespace guess_the_number.Properties
 {
 
 

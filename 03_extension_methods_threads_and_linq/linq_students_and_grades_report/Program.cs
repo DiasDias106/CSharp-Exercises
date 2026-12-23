@@ -1,4 +1,4 @@
-﻿using Abr23;
+﻿using Linq_report;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -6,61 +6,61 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Abr23
+namespace Linq_report
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            BD bD = new BD();
-            bD.alunos.Add(new Aluno() { Num=100,Nome="Pateta", Turma="B"});
-            Aluno morto = bD.alunos.Where(x=>x.Nome.Equals("Zé Carioca")).FirstOrDefault(); 
-            if(morto!=null)bD.alunos.Remove(morto);
+            DB db = new DB();
+            db.students.Add(new Student() { Num=100,Name="Goofy", Class="B"});
+            Student removed = db.students.Where(x=>x.Name.Equals("José Carioca")).FirstOrDefault(); 
+            if(removed!=null)db.students.Remove(removed);
 
-            morto = bD.alunos.Find(x=>x.Num==100);
-            if (morto != null) bD.alunos.Remove(morto);
-            var alfa = from a in bD.alunos
-                       orderby a.Nome descending
-                       //where a.Turma.Equals("A")
+            removed = db.students.Find(x=>x.Num==100);
+            if (removed != null) db.students.Remove(removed);
+            var alpha = from a in db.students
+                       orderby a.Name descending
+                       //where a.Class.Equals("A")
                        select a;
 
-            Aluno editada = bD.alunos.Find(x => x.Nome.Equals("Margarida"));
-            if (editada != null) editada.Nome = "Margarida, namorada do Donald";
-            foreach (var a in alfa) Console.WriteLine($"{a.ToString(),44}");
+            Student edited = db.students.Find(x => x.Name.Equals("Daisy Duck"));
+            if (edited != null) edited.Name = "Daisy Duck, Donald's girlfriend";
+            foreach (var a in alpha) Console.WriteLine($"{a.ToString(),44}");
 
-            Console.WriteLine("\n\n\n--------------------(Totais)---------------------");
-            var bravo = from a in bD.alunos
-                        group a by a.Turma
+            Console.WriteLine("\n\n\n--------------------(Totals)---------------------");
+            var bravo = from a in db.students
+                        group a by a.Class
                         into G
-                        select new { Turma = G.Key, Total = G.Count(), Alunos = G };
+                        select new { Class = G.Key, Total = G.Count(), Students = G };
 
             foreach(var b in bravo)
             {
-                Console.WriteLine($"\t\t::::::::::::::::::::::::::: TURMA:{String.Format("{0,-2}",b.Turma)} Total de alunos {b.Total}");
-                foreach(var a in b.Alunos) Console.WriteLine($"{a.ToString(),33}");
+                Console.WriteLine($"\t\t::::::::::::::::::::::::::: CLASS:{String.Format("{0,-2}",b.Class)} Total students {b.Total}");
+                foreach(var a in b.Students) Console.WriteLine($"{a.ToString(),33}");
             }
-            Console.WriteLine("--------------------(Estatística)---------------------");
+            Console.WriteLine("--------------------(Statistics)---------------------");
 
-            //Moste o Nome de cada aluno, total de notas, média das notas, contar de negas,
-            //                   nota máxima e nota mínima e por baixo desta linha
-            //                   de estatística por aluno, mostre a lista das respetivas
-            //                   disciplinas e níveis. 
-            var charlie = from a in bD.alunos
-                          join n in bD.notas
+            //Show each student's name, number of grades, average grade, number of fails,
+            //                   highest and lowest grade, and below this line
+            //                   of statistics per student, show the list of their
+            //                   subjects and levels. 
+            var charlie = from a in db.students
+                          join n in db.grades
                           on a.Num equals n.Num
-                          let dado = new { Num = a.Num, Nome = a.Nome, Disciplina = n.Disciplina, Nivel = n.Nivel }
-                          group dado by dado.Nome
+                          let item = new { Num = a.Num, Name = a.Name, Subject = n.Subject, Nivel = n.Nivel }
+                          group item by item.Name
                           into G
-                          select new {Nome=G.Key, Total=G.Count(), Media=G.Average(x=>x.Nivel).ToString("00.00"), 
-                                       Negas=G.Count(x=>x.Nivel<10), Max=G.Max(x=>x.Nivel) , Min = G.Min(x=>x.Nivel), 
-                              Notas=G };
+                          select new {Name=G.Key, Total=G.Count(), Average=G.Average(x=>x.Nivel).ToString("00.00"), 
+                                       Fails=G.Count(x=>x.Nivel<10), Max=G.Max(x=>x.Nivel) , Min = G.Min(x=>x.Nivel), 
+                              Grades=G };
 
             foreach(var c in charlie)
             {
-                Console.WriteLine($"Nome:{String.Format("{0,-24}",c.Nome)}\t Total:{c.Total}\t" +
-                    $" Média:{c.Media} Negas:{c.Negas}  Max:{c.Max} Min:{c.Min}   ");
+                Console.WriteLine($"Name:{String.Format("{0,-24}",c.Name)}\t Total:{c.Total}\t" +
+                    $" Average:{c.Average} Fails:{c.Fails}  Max:{c.Max} Min:{c.Min}   ");
 
-                foreach(var s in c.Notas) Console.WriteLine($"\n {s.Disciplina}::{s.Nivel}");
+                foreach(var s in c.Grades) Console.WriteLine($"\n {s.Subject}::{s.Nivel}");
                 Console.WriteLine("\n---------------------------------------------------------------------\n");
             }
 
@@ -72,18 +72,18 @@ namespace Abr23
 }
 
 
-//var charlie = from a in bD.alunos
-//              join n in bD.notas
+//var charlie = from a in db.students
+//              join n in db.grades
 //              on a.Num equals n.Num
-//              let dado = new { Num = a.Num, Nome = a.Nome, Turma = a.Turma, Disciplina = n.Disciplina, Nivel = n.Nivel }
-//              group dado by dado.Nome
+//              let item = new { Num = a.Num, Name = a.Name, Class = a.Class, Subject = n.Subject, Nivel = n.Nivel }
+//              group item by item.Name
 //                         into G
-//              select new { Nome = G.Key, Total = G.Count(), Negas = G.Count(x => x.Nivel < 10), Media = G.Average(x => x.Nivel), Dados = G };
+//              select new { Name = G.Key, Total = G.Count(), Fails = G.Count(x => x.Nivel < 10), Average = G.Average(x => x.Nivel), Data = G };
 
 //foreach (var c in charlie)
 //{
-//    Console.WriteLine($"{c.Nome} Média:{c.Media.ToString("00.00")} Count:{c.Total}  Negas:{c.Negas}");
-//    foreach (var d in c.Dados) Console.WriteLine($"{d.Disciplina}->{d.Nivel}");
+//    Console.WriteLine($"{c.Name} Average:{c.Average.ToString("00.00")} Count:{c.Total}  Fails:{c.Fails}");
+//    foreach (var d in c.Data) Console.WriteLine($"{d.Subject}->{d.Nivel}");
 //    Console.WriteLine("\n-------------------------------------------------------\n");
 
 //}

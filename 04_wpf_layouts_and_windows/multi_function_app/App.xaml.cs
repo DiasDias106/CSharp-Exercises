@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace programa_multifunções
+namespace multifunction_app
 {
     /// <summary>
     /// Interaction logic for App.xaml

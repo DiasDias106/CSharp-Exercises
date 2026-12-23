@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace Calculadora_projeto
+namespace Calculator_project
 {
     /// <summary>
     /// Interaction logic for App.xaml

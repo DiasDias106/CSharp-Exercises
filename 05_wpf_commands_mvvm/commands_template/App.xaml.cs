@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace teste_special
+namespace special_test
 {
     /// <summary>
     /// Interaction logic for App.xaml

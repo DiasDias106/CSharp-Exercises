@@ -5,18 +5,18 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace delegates_e_landas
+namespace delegates_and_lambdas
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("varias operações");
-            Console.WriteLine("introduza um numero");
+            Console.WriteLine("several operations");
+            Console.WriteLine("enter a number");
             int x = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("introduza outro numero");
+            Console.WriteLine("enter another number");
             int y = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("introduza a operação desejada");
+            Console.WriteLine("enter the operation");
             string op = Console.ReadLine();
             func sefe;
             switch(op)
@@ -37,7 +37,7 @@ namespace delegates_e_landas
                     sefe = (a, b) => a % b;
                     break;
                 default:
-                    Console.WriteLine("operacao invalida");
+                    Console.WriteLine("invalid operation");
                     break;
             }
             if (sefe != null) { Console.WriteLine(sefe(x, y)); }

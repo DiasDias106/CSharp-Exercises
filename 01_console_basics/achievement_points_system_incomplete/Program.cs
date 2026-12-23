@@ -4,13 +4,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace sistema_de_pontos
+namespace points_system
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Pontos jogador1 = new Pontos();
+            Points player1 = new Points();
 
         }
     }

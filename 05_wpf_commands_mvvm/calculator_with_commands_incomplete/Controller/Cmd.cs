@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace calculadora1.Controller
+namespace calculator1.Controller
 {
     internal class Cmd : ICommand
     {

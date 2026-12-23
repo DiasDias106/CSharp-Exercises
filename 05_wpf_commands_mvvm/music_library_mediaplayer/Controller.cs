@@ -7,23 +7,23 @@ using System.Windows;
 using System.Windows.Media.Animation;
 using System.Windows.Media;
 
-namespace biblioteca_musicas
+namespace music_library
 {
     internal class Controller :UIElement
     {
-        public Cmd cmdmusica {  get; set; }
+        public Cmd cmdMusic {  get; set; }
 
 
         public Controller()
         {
-            cmdmusica = new Cmd(Musica, Canmusica);
+            cmdMusic = new Cmd(Music, CanPlayMusic);
         }
 
-        public bool Canmusica(object parameter)
+        public bool CanPlayMusic(object parameter)
         {
             return true;
         }
-        public void Musica(object parameter)
+        public void Music(object parameter)
         {
             MediaTimeline mTimeline =
     new MediaTimeline(new Uri(@"sampleMedia\xbox.wmv", UriKind.Relative));

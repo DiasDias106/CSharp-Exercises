@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace musica2
+namespace music2
 {
     /// <summary>
     /// Interaction logic for App.xaml

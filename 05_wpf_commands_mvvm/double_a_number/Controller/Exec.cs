@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace Dobro.Controller
+namespace DoubleNumber.Controller
 {
     internal class Exec : ICommand
     {

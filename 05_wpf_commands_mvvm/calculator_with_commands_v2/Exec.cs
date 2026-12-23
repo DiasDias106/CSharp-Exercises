@@ -5,16 +5,16 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace Calculadora
+namespace Calculator
 {
     internal class Exec:ICommand
     {
-        private Action<Object> acao { get; set; }
+        private Action<Object> action { get; set; }
         private Predicate<Object> predicado { get; set; }
 
 
-        public Exec(Action<object> conta, Predicate<Object> pred) {
-            this.acao = conta;
+        public Exec(Action<object> callback, Predicate<Object> pred) {
+            this.action = callback;
             this.predicado = pred;
         }
 
@@ -27,7 +27,7 @@ namespace Calculadora
 
         public void Execute(object parameter)
         {
-            acao.Invoke(parameter);
+            action.Invoke(parameter);
         }
     }
 }

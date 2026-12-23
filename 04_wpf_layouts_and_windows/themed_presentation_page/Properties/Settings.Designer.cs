@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace pagina_tematica.Properties
+namespace themed_page.Properties
 {
 
 

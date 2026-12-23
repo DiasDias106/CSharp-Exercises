@@ -4,15 +4,15 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace metodo_extensão
+namespace extension_method
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("incira string");
-            string valor = Console.ReadLine();
-            Console.WriteLine(Mentor.reverter(valor));
+            Console.WriteLine("enter a string");
+            string input = Console.ReadLine();
+            Console.WriteLine(Mentor.reverse(input));
             Console.ReadLine();
         }
     }

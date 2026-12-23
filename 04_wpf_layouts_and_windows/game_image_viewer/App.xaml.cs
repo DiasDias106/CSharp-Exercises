@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace imagens_do_jogo
+namespace game_images
 {
     /// <summary>
     /// Interaction logic for App.xaml

@@ -5,13 +5,13 @@ using System.Runtime.CompilerServices;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace metodo_extensão
+namespace extension_method
 {
     static class Mentor
     {
-        public static string reverter(this string valor)
+        public static string reverse(this string input)
         {
-            return new string(valor.ToCharArray().Reverse().ToArray()); ;
+            return new string(input.ToCharArray().Reverse().ToArray()); ;
         }
     }
 }

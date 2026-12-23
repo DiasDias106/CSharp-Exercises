@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace progeto_treino
+namespace training_project
 {
     /// <summary>
     /// Interaction logic for App.xaml

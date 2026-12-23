@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "music", "music.csproj", "{B4A3CEEA-865E-4F70-9C5A-3A2558A832FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4A3CEEA-865E-4F70-9C5A-3A2558A832FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4A3CEEA-865E-4F70-9C5A-3A2558A832FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4A3CEEA-865E-4F70-9C5A-3A2558A832FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4A3CEEA-865E-4F70-9C5A-3A2558A832FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B0462F3A-D75F-46A6-B773-BEDD32144D66}
+	EndGlobalSection
+EndGlobal

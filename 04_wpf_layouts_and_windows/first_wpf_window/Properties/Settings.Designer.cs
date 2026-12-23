@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace progeto_treino.Properties
+namespace training_project.Properties
 {
 
 

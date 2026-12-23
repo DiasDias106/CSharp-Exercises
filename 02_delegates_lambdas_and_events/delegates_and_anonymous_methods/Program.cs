@@ -20,13 +20,13 @@ namespace Delegate2
             //int z = 4;
             //z = func(ref z, 3);
             //Console.WriteLine(z);
-            int m = utelidades.charlie(12, 3, (a, b) => a > b);
+            int m = utilities.charlie(12, 3, (a, b) => a > b);
             Console.WriteLine(m);
             Console.ReadLine();
 
         }
 
-        public class utelidades
+        public class utilities
         {
             public static int charlie(int a, int b, mypredi p)
             {

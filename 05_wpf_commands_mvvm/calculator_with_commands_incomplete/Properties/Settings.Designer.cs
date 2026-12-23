@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace calculadora1.Properties
+namespace calculator1.Properties
 {
 
 

@@ -4,14 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Calculadora
+namespace Calculator
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Calculadora");
-            Console.WriteLine("introduza a operação que pretende executar");
+            Console.WriteLine("Calculator");
+            Console.WriteLine("enter the operation you want to run");
             string op = Console.ReadLine();
             int x = 2, y = 3;
             func f = null;
@@ -30,7 +30,7 @@ namespace Calculadora
                     f = (a, b) => a / b;
                     break;
                 default:
-                    Console.WriteLine("operação invalida");
+                    Console.WriteLine("invalid operation");
                     break;
             }
 

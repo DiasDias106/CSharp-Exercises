@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace progeto_treino
+namespace training_project
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

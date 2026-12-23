@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace descontos.Properties
+namespace discounts.Properties
 {
 
 

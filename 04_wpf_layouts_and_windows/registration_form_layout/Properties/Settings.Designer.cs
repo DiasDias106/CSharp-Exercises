@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace formulariop.Properties
+namespace registration_form.Properties
 {
 
 

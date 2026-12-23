@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace adivinhar_numero.imagens
+namespace guess_the_number.images
 {
     internal class Cmd : ICommand
     {

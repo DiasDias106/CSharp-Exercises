@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace biblioteca_musicas
+namespace music_library
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

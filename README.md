@@ -1,6 +1,6 @@
 # C# Practice
 
-C# exercises from the Programming II course (1st year, Computer Engineering): console programs and WPF desktop apps, from the basics to delegates, LINQ and the command/MVVM pattern.
+C# exercises: console programs and WPF desktop apps, from the basics to delegates, LINQ and the command/MVVM pattern.
 
 Each folder is a Visual Studio project (.NET Framework 4.7.2 / 4.8). Open the `.sln` or `.csproj` in Visual Studio 2022 and run it.
 

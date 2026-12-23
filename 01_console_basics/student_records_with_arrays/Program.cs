@@ -4,14 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace alunos_dados
+namespace student_records
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Turma turmas = new Turma();
-            turmas.dados();
+            Class classes = new Class();
+            classes.data();
 
             
         }

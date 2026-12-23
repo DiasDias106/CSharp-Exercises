@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace Calculadora_projeto
+namespace Calculator_project
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

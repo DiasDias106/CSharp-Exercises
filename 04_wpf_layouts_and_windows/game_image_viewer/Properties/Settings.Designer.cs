@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace imagens_do_jogo.Properties
+namespace game_images.Properties
 {
 
 

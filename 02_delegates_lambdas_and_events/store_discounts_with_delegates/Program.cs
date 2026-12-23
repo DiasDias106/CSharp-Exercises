@@ -5,16 +5,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace descontos_loja
+namespace store_discounts
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            loja cliente1 = new loja();
-            Console.WriteLine("introduza a quantia desejada");
+            Store client1 = new Store();
+            Console.WriteLine("enter the amount");
             float q = Convert.ToInt32(Console.ReadLine());
-            cliente1.descontar(q);
+            client1.applyDiscount(q);
             Console.ReadKey();
         }
     }

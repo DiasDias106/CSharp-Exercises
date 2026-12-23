@@ -5,24 +5,24 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace Calculadora
+namespace Calculator
 {
     internal class Controler:UIElement
     {
-        MainWindow janela = (MainWindow)App.Current.MainWindow;
-        public Exec incerir_numero { get; set; }
+        MainWindow window = (MainWindow)App.Current.MainWindow;
+        public Exec insert_number { get; set; }
 
         public Controler()
         {
-            this.incerir_numero = new Exec(incerir, canincerir);
+            this.insert_number = new Exec(insert, canInsert);
         }
-        public bool canincerir(Object sender)
+        public bool canInsert(Object sender)
         {
             return true;
         }
-        public void incerir(Object sender)
+        public void insert(Object sender)
         {
-            janela.txconta.Text = "1";
+            window.txtInput.Text = "1";
         }
         
     }

@@ -7,7 +7,7 @@
         xmlns:ctrl="clr-namespace:Wpf1.Controller"
         mc:Ignorable="d"
         Background="Black"
-        Title="Aplicação I" Height="650" Width="800">
+        Title="Application I" Height="650" Width="800">
     <Window.Resources>
         <ctrl:ControllerI x:Key="ctrl"></ctrl:ControllerI>
         <Style x:Key="mnustyle" TargetType="MenuItem">
@@ -34,34 +34,34 @@
             <Menu  DockPanel.Dock="Top" FontSize="22">
                 <MenuItem     Style="{StaticResource mnustyle}" Header="File">
                     <MenuItem  
-                         CommandParameter="Inicio"
- Command="{Binding cmdNavegar, Source={StaticResource ctrl}}"
-                        Style="{StaticResource mnustyle}" Header="Início"></MenuItem>
+                         CommandParameter="Home"
+ Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Style="{StaticResource mnustyle}" Header="Home"></MenuItem>
                     <Separator />
                     <MenuItem 
                         
                         Style="{StaticResource mnustyle}" 
-                        Header="Sair" 
-                        Command="{Binding cmdSair, Source={StaticResource ctrl}}" 
+                        Header="Exit" 
+                        Command="{Binding cmdExit, Source={StaticResource ctrl}}" 
                         
                         >
                         
                     </MenuItem>
                 </MenuItem>
-                <MenuItem Style="{StaticResource mnustyle}"  Header="Aplicações">
+                <MenuItem Style="{StaticResource mnustyle}"  Header="Applications">
                     <MenuItem  
-                        CommandParameter="Selos"
-                        Command="{Binding cmdNavegar, Source={StaticResource ctrl}}"
-                        Style="{StaticResource mnustyle}" Header="Selos"></MenuItem>
+                        CommandParameter="Stamps"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Style="{StaticResource mnustyle}" Header="Stamps"></MenuItem>
                     <MenuItem   
-                        CommandParameter="Dados"
-                        Command="{Binding cmdNavegar, Source={StaticResource ctrl}}"
-                        Style="{StaticResource mnustyle}" Header="Jogo Dados"></MenuItem>
+                        CommandParameter="Dice"
+                        Command="{Binding cmdNavigate, Source={StaticResource ctrl}}"
+                        Style="{StaticResource mnustyle}" Header="Dice Game"></MenuItem>
                 </MenuItem>
 
             </Menu>
         </DockPanel>
-        <Frame NavigationUIVisibility="Visible" Grid.Row="1" x:Name="frame" Source="/View/Inicio.xaml" ></Frame>
+        <Frame NavigationUIVisibility="Visible" Grid.Row="1" x:Name="frame" Source="/View/Home.xaml" ></Frame>
 
     </Grid>
 </Window>

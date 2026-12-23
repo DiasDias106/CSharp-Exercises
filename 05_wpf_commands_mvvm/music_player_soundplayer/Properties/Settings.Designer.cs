@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace musica.Properties
+namespace music.Properties
 {
 
 

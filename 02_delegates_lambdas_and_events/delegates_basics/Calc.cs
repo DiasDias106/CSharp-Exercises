@@ -6,13 +6,13 @@ using System.Threading.Tasks;
 
 namespace Delegates
 {
-    public delegate void opera(int a, int b);
+    public delegate void operation(int a, int b);
     internal class Calc
     {
-      public static void soma(int a, int b)
+      public static void sum(int a, int b)
         {
-            int soma = a + b;
-            Console.WriteLine($"soma{soma}");
+            int sum = a + b;
+            Console.WriteLine($"sum: {sum}");
         }
     }
 }

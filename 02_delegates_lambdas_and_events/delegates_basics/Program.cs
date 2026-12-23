@@ -10,13 +10,13 @@ namespace Delegates
     {
         static void Main(string[] args)
         {
-            opera dlg = Calc.soma;
+            operation dlg = Calc.sum;
             //dlg += delegate (int x, int y)
             //{
             //    int multi = x * y;
-            //    Console.WriteLine($"multiplicação : {multi}");
+            //    Console.WriteLine($"multiplication: {multi}");
             //};
-            dlg += (x, y) => { Console.WriteLine($"multiplicação : {x * y}"); };
+            dlg += (x, y) => { Console.WriteLine($"multiplication: {x * y}"); };
             dlg(7, 4);
             Console.ReadKey();
         }

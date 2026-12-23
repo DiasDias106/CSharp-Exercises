@@ -1,7 +1,7 @@
-﻿<Application x:Class="adivinhar_numero.App"
+﻿<Application x:Class="guess_the_number.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:adivinhar_numero"
+             xmlns:local="clr-namespace:guess_the_number"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
          

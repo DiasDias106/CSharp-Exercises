@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
 
-namespace biblioteca_musicas
+namespace music_library
 {
     internal class Cmd : ICommand
     {

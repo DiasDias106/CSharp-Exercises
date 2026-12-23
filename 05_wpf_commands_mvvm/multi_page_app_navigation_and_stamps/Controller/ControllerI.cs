@@ -9,48 +9,48 @@ namespace Wpf1.Controller
 {
     internal class ControllerI : UIElement
     {
-        public Cmd cmdSair { get; set; }
-        public Cmd cmdNavegar { get; set; }
+        public Cmd cmdExit { get; set; }
+        public Cmd cmdNavigate { get; set; }
         public ControllerI()
         {
-            cmdSair = new Cmd(Sair, canSair);
-            cmdNavegar=new Cmd(Navegar, canNavegar);
+            cmdExit = new Cmd(Exit, canExit);
+            cmdNavigate=new Cmd(Navigate, canNavigate);
         }
 
         MainWindow main = (MainWindow)App.Current.MainWindow;
 
-        public bool canNavegar(Object parameter)
+        public bool canNavigate(Object parameter)
         {
             return true;
         }
-        public void Navegar(Object parameter)
+        public void Navigate(Object parameter)
         {
-            string destino = parameter.ToString();
-            switch (destino)
+            string target = parameter.ToString();
+            switch (target)
             {
-                case "Dados":
-                    main.frame.Source = new Uri("/View/Dados.xaml", UriKind.Relative);
+                case "Dice":
+                    main.frame.Source = new Uri("/View/Dice.xaml", UriKind.Relative);
                     break;
-                case "Inicio":
-                    main.frame.Source = new Uri("/View/Inicio.xaml",UriKind.Relative);
+                case "Home":
+                    main.frame.Source = new Uri("/View/Home.xaml",UriKind.Relative);
                     break;
-                case "Selos":
-                    main.frame.Source = new Uri("/View/Selos.xaml",UriKind.Relative);
+                case "Stamps":
+                    main.frame.Source = new Uri("/View/Stamps.xaml",UriKind.Relative);
                     break;
 
                 default:
-                    main.frame.Source = new Uri("/View/Inicio.xaml", UriKind.Relative);
+                    main.frame.Source = new Uri("/View/Home.xaml", UriKind.Relative);
                     break;
             }
 
         }
 
 
-        public bool canSair(Object paramter)
+        public bool canExit(Object paramter)
         {
             return true;
         }
-        public void Sair(Object parameter)
+        public void Exit(Object parameter)
         {
             App.Current.Shutdown();
         }
